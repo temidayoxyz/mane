@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Måne Perfumery</title>
+  <meta name="description" content="Samples, orders and full-moon visits at the Måne atelier in Copenhagen." />
+  <meta property="og:title" content="Contact — Måne Perfumery" />
+  <meta property="og:image" content="/mane/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="/mane/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Spline+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header id="site-header" data-page="contact"></header>
+
+  <main>
+    <section class="page-hero page-hero-contact">
+      <p class="kicker">Contact</p>
+      <h1>Write to the<br /><em>moon's keeper.</em></h1>
+      <p class="lede">Samples, orders, full-moon visits, or a description of a memory you'd like to wear — Astrid reads every letter herself, and answers within the phase.</p>
+    </section>
+
+    <section class="contact-grid section">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>Ask for samples</option>
+            <option>Order a bottle</option>
+            <option>Full-moon visit</option>
+            <option>A memory to wear</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn-gold" type="submit">Send the letter</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-side">
+        <div class="side-card">
+          <p class="kicker">The atelier</p>
+          <p><strong>Måne parfumeri</strong><br />Jægersborggade 47, 3. sal<br />2200 København N, Denmark</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Full-moon evenings</p>
+          <p>One evening a month, 17:00–21:00.<br />Next: see the homepage phase card.<br />Booking is by letter — no walk-ins.</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Write</p>
+          <p><a href="mailto:astro@maneparfum.dk">astro@maneparfum.dk</a><br /><a href="tel:+4533601122">+45 33 60 11 22</a></p>
+        </div>
+        <div class="side-card side-card-img">
+          <img src="/mane/img/bottle-fabric.jpg" alt="A perfume bottle on soft fabric" />
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#15131A"/>
+  <circle cx="860" cy="210" r="150" fill="#E4DFD3"/>
+  <circle cx="930" cy="150" r="120" fill="#15131A"/>
+  <circle cx="860" cy="210" r="150" fill="none" stroke="#B98A2F" stroke-width="2"/>
+  <text x="100" y="290" font-family="Georgia, serif" font-size="140" fill="#E4DFD3">Måne</text>
+  <text x="102" y="355" font-family="Georgia, serif" font-size="42" font-style="italic" fill="#B98A2F">three scents, named for the moon's phases</text>
+  <text x="102" y="445" font-family="Arial, sans-serif" font-size="25" fill="#8E84A8" letter-spacing="6">PERFUMERY · COPENHAGEN · SMALL BATCHES</text>
+  <text x="102" y="515" font-family="Arial, sans-serif" font-size="21" fill="#CDC7B8">Ny · Halv · Full — blended by hand, bottled at the new moon</text>
+</svg>
