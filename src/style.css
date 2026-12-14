@@ -10,7 +10,7 @@
   --moon: #E4DFD3;
   --moon-dim: #CDC7B8;
   --gold: #B98A2F;
-  --gold-deep: #96691C;
+  --gold-deep: #A87E27;
   --lav: #8E84A8;
   --line: rgba(228, 223, 211, 0.14);
   --line-dark: rgba(21, 19, 26, 0.14);
@@ -252,14 +252,6 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   margin: 0 auto;
   padding: 8rem 2rem 4.5rem;
   width: 100%;
-}
-
-.kicker {
-  font-size: 0.75rem;
-  letter-spacing: 0.26em;
-  color: var(--gold);
-  margin-bottom: 1.1rem;
-  font-weight: 500;
 }
 
 .hero h1 {
@@ -759,7 +751,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 .side-card strong { color: var(--moon); font-weight: 500; }
 
 .side-card a { color: var(--gold); text-decoration: none; transition: color 0.25s; }
-.side-card a:hover { color: var(--gold-deep); }
+.side-card a:hover { color: var(--moon-dim); }
 
 .side-card-img { padding: 0; border: none; background: none; }
 .side-card-img img { aspect-ratio: 16 / 10; object-fit: cover; width: 100%; }
@@ -832,7 +824,7 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
   gap: 1rem;
   flex-wrap: wrap;
   font-size: 0.78rem;
-  color: rgba(228, 223, 211, 0.45);
+  color: rgba(228, 223, 211, 0.65);
 }
 
 .footer-bottom .lunar { color: var(--gold); }
