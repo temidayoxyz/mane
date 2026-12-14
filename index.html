@@ -13,29 +13,34 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Spline+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="home">
   <header id="site-header" data-page="home"></header>
 
   <main>
     <!-- HERO -->
     <section class="hero">
-      <div class="hero-media">
-        <img src="/mane/img/hero-perfume.jpg" alt="An elegant perfume bottle with amber liquid in dramatic light" width="1800" height="2400" />
-      </div>
-      <div class="hero-content">
-        
-        <h1>Three scents.<br /><em>Named for the<br />moon's phases.</em></h1>
-        <p class="lede">Perfumery, Copenhagen, small batches. Måne makes one collection at a time: three fragrances, blended by hand from botanical absolutes, left to settle for a full lunar month before a single bottle is filled.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="/mane/scents.html">The scents</a>
-          <a class="btn btn-ghost" href="/mane/atelier.html">The atelier</a>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1>Three scents.<br /><em>Named for the<br />moon's phases.</em></h1>
+          <p class="lede">Perfumery, Copenhagen, small batches. Måne makes one collection at a time: three fragrances, blended by hand from botanical absolutes, left to settle for a full lunar month before a single bottle is filled.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="/mane/scents.html">The scents</a>
+            <a class="btn btn-ghost" href="/mane/atelier.html">The atelier</a>
+          </div>
         </div>
+        <aside class="hero-phase" aria-label="Current moon phase">
+          <span class="phase-label">Current phase</span>
+          <span class="phase-name">Waning gibbous</span>
+          <span class="phase-note">Voksende — the scent in<br />settling now</span>
+        </aside>
       </div>
-      <aside class="hero-phase" aria-label="Current moon phase">
-        <span class="phase-label">Current phase</span>
-        <span class="phase-name">Waning gibbous</span>
-        <span class="phase-note">Voksende — the scent in<br />settling now</span>
-      </aside>
+      <div class="moon-row" aria-hidden="true">
+        <span class="moon m-full"><i></i></span>
+        <span class="moon m-gibbous current"><i></i></span>
+        <span class="moon m-half"><i></i></span>
+        <span class="moon m-crescent"><i></i></span>
+        <span class="moon m-new"><i></i></span>
+      </div>
     </section>
 
     <!-- THE THREE -->
